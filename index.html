@@ -1,26 +1,196 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>
-        Myself
-    </title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>James Sitaula — Front-end Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>
-        James Sitaula
-    </h1>
-    <p>
-        I am James Sitaula, a curious and motivated learner from jhapa, Nepal. I have a strong interest in
-        technology, especially in web development using HTML, CSS, and JavaScript. I enjoy creating practical projects
-        and once worked on building a small website related to showing real-time population data for Nepal. Along with
-        technology, I also focus on improving my academic skills, particularly in mathematics. I prefer clear,
-        step-by-step explanations that help me understand difficult topics such as coordinate geometry. In my free time,
-        I also enjoy exploring movies and interesting stories. I use the internet and modern tools to expand my
-        knowledge and develop new skills. Overall, I am a hardworking learner who is eager to learn, solve problems, and
-        continue growing in the field of technology and education. 🚀
-    </p>
-</body>
 
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z"/></svg>
+      James
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-secondary">Get in touch</a>
+      <a href="https://github.com/James0098-max" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" type="button"><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-sheet" id="mobileSheet">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#journey">Journey</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Front-end · Beginner</div>
+        <h1>I build small things well, and I'm still learning to build big ones.</h1>
+        <p class="hero-sub">I'm James — currently learning web development with HTML, CSS, and JavaScript. My skill level is still early, but I'm putting in consistent time and building real things as I go.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a href="#skills" class="btn btn-secondary">See what I know</a>
+        </div>
+      </div>
+      <div class="hero-order-2">
+        <div class="code-card">
+          <div class="code-card-bar">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="code-card-name">about-james.html</span>
+          </div>
+          <pre class="code"><span class="tok-com">&lt;!-- still learning, still building --&gt;</span>
+<span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"intro"</span><span class="tok-tag">&gt;</span>
+  <span class="tok-tag">&lt;h1&gt;</span><span class="tok-txt">Hi, I'm James</span><span class="tok-tag">&lt;/h1&gt;</span>
+  <span class="tok-tag">&lt;p&gt;</span><span class="tok-txt">Learning HTML, CSS &amp; JS</span>
+  <span class="tok-txt">one small project at a time.</span><span class="tok-tag">&lt;/p&gt;</span>
+<span class="tok-tag">&lt;/section&gt;</span></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section-soft">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <div class="section-eyebrow">About</div>
+          <h2 style="margin-bottom:20px;">Where I'm starting from</h2>
+          <p>I'm early in my coding journey. Right now that means getting comfortable with the fundamentals — writing clean HTML, styling with CSS, and adding basic interactivity with JavaScript.</p>
+          <p>I don't have a long list of finished projects yet, and I'm not going to pretend otherwise. What I do have is consistency: I show up, build something, break it, and figure out why.</p>
+          <p>This site itself is one of those projects — built by hand while learning.</p>
+        </div>
+        <div class="fact-card reveal">
+          <div class="fact-row"><span>Focus</span><span>Front-end basics</span></div>
+          <div class="fact-row"><span>Level</span><span>Beginner</span></div>
+          <div class="fact-row"><span>Learning</span><span>HTML · CSS · JS</span></div>
+          <div class="fact-row"><span>Approach</span><span>Build, break, fix</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Skills</div>
+        <h2>What I actually know</h2>
+        <p>No inflated claims — this is genuinely where I am right now.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-mark skill-mark-html">HTML</div>
+          <h3>Structure</h3>
+          <p>Comfortable writing semantic markup — sections, forms, and page layout that make sense.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-mark skill-mark-css">CSS</div>
+          <h3>Styling</h3>
+          <p>Building layouts with flexbox and grid, and getting more confident with responsive design.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-mark skill-mark-js">JS</div>
+          <h3>Interactivity</h3>
+          <p>Learning core JavaScript — DOM manipulation, events, and basic logic for simple features.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="section-soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Journey</div>
+        <h2>How I got here</h2>
+        <p>The actual order I've been learning in.</p>
+      </div>
+      <div class="journey">
+        <div class="journey-item reveal">
+          <div class="journey-num">01<div class="journey-line"></div></div>
+          <div class="journey-body">
+            <h3>Started with HTML</h3>
+            <p>Learned how web pages are structured and how elements relate to each other.</p>
+            <span class="journey-status status-done">Done</span>
+          </div>
+        </div>
+        <div class="journey-item reveal">
+          <div class="journey-num">02<div class="journey-line"></div></div>
+          <div class="journey-body">
+            <h3>Picked up CSS</h3>
+            <p>Moved into styling — layout, spacing, color, and making pages actually look intentional.</p>
+            <span class="journey-status status-done">Done</span>
+          </div>
+        </div>
+        <div class="journey-item reveal">
+          <div class="journey-num">03<div class="journey-line"></div></div>
+          <div class="journey-body">
+            <h3>Learning JavaScript</h3>
+            <p>Working through the basics — variables, functions, events, and small interactive features.</p>
+            <span class="journey-status status-now">In progress</span>
+          </div>
+        </div>
+        <div class="journey-item reveal">
+          <div class="journey-num">04</div>
+          <div class="journey-body">
+            <h3>Building real projects</h3>
+            <p>Putting all three together into small, complete projects I can actually show.</p>
+            <span class="journey-status status-next">Up next</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-band reveal">
+        <h2>Let's talk</h2>
+        <p>Open to feedback, learning resources, or just connecting with other developers.</p>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-on-coral" id="copyEmailBtn" data-email="jamessitaula6@gmail.com">Email me</button>
+          <a href="https://github.com/James0098-max" target="_blank" rel="noopener" class="btn btn-outline-on-coral">GitHub</a>
+          <button type="button" class="btn btn-outline-on-coral" id="backToTopBtn">Back to top</button>
+        </div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/james-sitaula-08b410342/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/jamessitaula1" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:jamessitaula6@gmail.com">jamessitaula6@gmail.com</a>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="#top" class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z"/></svg>
+      James
+    </a>
+    <p>&copy; 2026 James Sitaula. Built by hand while learning.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
